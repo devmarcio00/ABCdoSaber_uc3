@@ -10,7 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- define e insere um favicon no documento HTML -->
-    <link href= "{% static 'img/python.ico' %}" rel="shortcut icon">
+    <link href="{% static 'img/python.ico' %}" rel="shortcut icon">
 
     <!-- versao gratuita do Font Awesome icons-->
     <script src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" crossorigin="anonymous"></script>
@@ -48,13 +48,14 @@
             </button>
 
             <!-- menu -->
-            {% block menu %}
+            {% block menu %} 
             {% endblock %}
 
-           
         </nav>
+
         {% block titulo_pagina %}
         {% endblock %}
+
     </header>
 
     {% block corpo %}
@@ -77,6 +78,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-Piv4xVNRyMGpqkS2by6br4gNJ7DXjqk09RmUpJ8jgGtD7zP9yug3goQfGII0yAns" crossorigin="anonymous">
     </script>
+
     {% block javascript_complementar %}
     {% endblock javascript_complementar %}
 

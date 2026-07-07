@@ -1,8 +1,5 @@
 from django.db import models
 
-# Create your models here.
-from django.db import models
-
 from titulo.models import Titulo
 
 # Create your models here.
@@ -46,11 +43,10 @@ class Instrutor(models.Model):
         blank=True,
         related_name='titulos',
         on_delete=models.SET_NULL,
-        db_column='codigo_titulo',
+        db_column='codigo_titulo',   
         help_text='Informe o código do título do instrutor'
-    )
+    )    
 
+    
     def __str__(self):
         return f'{self.id} {self.nome}'
-
-        

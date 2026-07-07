@@ -20,13 +20,12 @@ from django.views.generic import TemplateView
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    
     path('', TemplateView.as_view(template_name='escola.html')),
-
     path('titulo/', include("titulo.urls")),
-    path('aluno/', include("aluno.urls")),
     path('instrutor/', include("instrutor.urls")),
-    path('tipoatividade/', include("tipoatividade.urls")),
-    path('turma/', include("turma.urls")),
-    path('utilitarios/', include("utilitarios.urls")),
+    path('tipodeatividade/', include("tipodeatividade.urls")),
 ]
+
+# manipuladores de erro globais
+handler404 = 'titulo.views.error_404'
+handler500 = 'titulo.views.error_500'

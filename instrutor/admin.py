@@ -1,7 +1,5 @@
 from django.contrib import admin
-from titulo.models import Titulo
-from instrutor.models import Instrutor
-
+import instrutor.models
 
 # Register your models here.
-admin.site.register(Instrutor)
+admin.site.register(instrutor.models.Instrutor)
